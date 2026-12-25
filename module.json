@@ -1,0 +1,11 @@
+{
+    "name": "OfflineCash",
+    "alias": "offlinecash",
+    "description": "Offline Cash \u2014 a standalone Base-child template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\OfflineCash\\Providers\\OfflineCashTemplateServiceProvider"
+    ],
+    "files": []
+}

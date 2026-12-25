@@ -1,0 +1,35 @@
+/* =============================================================================
+   Offline Cash template - design tokens (design-vars layer).
+   Extracted from the legacy offline-cash palette (live_edit.css + options):
+   black primary, pill buttons, Jost body font. Contains ONLY :root custom
+   properties, mirroring the Big/Base design-styles/design-vars.css pattern.
+
+   Loaded AFTER Base's default design-vars.css (so this template's identity
+   wins) and BEFORE the saved colour scheme + live_edit.css (so user edits
+   override).
+   ============================================================================= */
+:root {
+    --mw-font-family-sans-serif: Jost, sans-serif;
+    --mw-primary-color: #000000;
+    --mw-link-color: #000000;
+    --mw-header-background-color: #ffffff;
+    --mw-header-link-color: #000000;
+    --mw-header-link-hover-color: #000000;
+    --mw-footer-primary-color: #000000;
+    --mw-footer-link-color: #000000;
+    --mw-footer-button-background-color: #000000;
+    --mw-footer-button-background-hover-color: #313131;
+    --mw-btn-border-radius: 26px;
+    --mw-btn-padding-block: 17px;
+    --mw-btn-padding-inline: 36px;
+    --mw-btn-font-size: 18px;
+    --mw-btn-background-color: #000000;
+    --mw-btn-background-hover-color: #313131;
+    --mw-btn-border-color: #000000;
+    --mw-btn-secondary-background-color: #000000;
+    --mw-btn-secondary-background-hover-color: #313131;
+    --mw-btn-secondary-border-color: #000000;
+    --mw-btn-outline-background-hover-color: #000000;
+    --mw-btn-outline-text-color: #000000;
+    --mw-btn-outline-border-color: #000000;
+}

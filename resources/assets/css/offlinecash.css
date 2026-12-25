@@ -1,0 +1,348 @@
+/* =============================================================================
+   Offline Cash - standalone identity stylesheet.
+   Ported from the legacy offline-cash (Big-family) template; scoped under
+   body.OfflineCash so it never leaks into the admin or other templates.
+   Palette: black primary + white, pill buttons, Jost typography, a grey
+   feature band and a raised white contact card - matching the legacy demo.
+   ============================================================================= */
+
+body.OfflineCash {
+    margin: 0;
+    color: #111111;
+    font-family: Jost, "Segoe UI", sans-serif;
+    background: #ffffff;
+    -webkit-font-smoothing: antialiased;
+}
+
+body.OfflineCash img {
+    max-width: 100%;
+}
+
+body.OfflineCash a {
+    color: inherit;
+    text-decoration: none;
+}
+
+body.OfflineCash h1,
+body.OfflineCash h2,
+body.OfflineCash h3,
+body.OfflineCash h4,
+body.OfflineCash h5 {
+    font-family: Jost, "Segoe UI", sans-serif;
+    color: #111111;
+}
+
+body.OfflineCash .oc-wrap {
+    width: min(1180px, calc(100% - 40px));
+    margin: 0 auto;
+}
+
+/* ---------- Header ---------- */
+body.OfflineCash .oc-header {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: #ffffff;
+    border-bottom: 1px solid #ececec;
+}
+
+body.OfflineCash .oc-header .oc-wrap {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    min-height: 80px;
+}
+
+body.OfflineCash .oc-brand {
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: 0.5px;
+    color: #000000;
+    white-space: nowrap;
+}
+
+body.OfflineCash .oc-nav {
+    margin-left: auto;
+}
+
+body.OfflineCash .oc-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 26px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+body.OfflineCash .oc-nav a {
+    color: #111111;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 6px 0;
+}
+
+body.OfflineCash .oc-nav a:hover {
+    opacity: 0.6;
+}
+
+body.OfflineCash .oc-header-cta {
+    margin-left: 10px;
+}
+
+/* ---------- Buttons (pill, black) ---------- */
+body.OfflineCash .btn,
+body.OfflineCash .oc-btn {
+    display: inline-block;
+    border-radius: 26px;
+    padding: 15px 36px;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1;
+    border: 2px solid #000000;
+    background: #000000;
+    color: #ffffff;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+body.OfflineCash .btn:hover,
+body.OfflineCash .oc-btn:hover {
+    background: #313131;
+    border-color: #313131;
+    color: #ffffff;
+}
+
+body.OfflineCash .btn-outline,
+body.OfflineCash .oc-btn-outline {
+    background: transparent;
+    color: #000000;
+}
+
+body.OfflineCash .btn-outline:hover,
+body.OfflineCash .oc-btn-outline:hover {
+    background: #000000;
+    color: #ffffff;
+}
+
+/* ---------- Sections ---------- */
+body.OfflineCash .oc-section {
+    padding: 70px 0;
+}
+
+body.OfflineCash .oc-section.p-0 {
+    padding: 0;
+}
+
+/* Hero */
+body.OfflineCash .oc-hero {
+    padding-top: 80px;
+}
+
+body.OfflineCash .oc-hero-title {
+    font-size: clamp(30px, 4.4vw, 52px);
+    font-weight: 400;
+    line-height: 1.2;
+    margin-bottom: 36px;
+}
+
+body.OfflineCash .oc-hero-cta {
+    margin-bottom: 56px;
+}
+
+body.OfflineCash .oc-hero-img {
+    width: 100%;
+    height: auto;
+    border-radius: 18px;
+}
+
+/* Tangible */
+body.OfflineCash .oc-tangible-title {
+    font-size: clamp(22px, 2.6vw, 30px);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+body.OfflineCash .oc-tangible-text {
+    font-size: clamp(22px, 2.4vw, 36px);
+    line-height: 1.35;
+    margin-bottom: 28px;
+}
+
+body.OfflineCash .oc-tangible-text .mdi-bitcoin {
+    font-size: 42px;
+    vertical-align: middle;
+}
+
+/* Cold-storage copy */
+body.OfflineCash .oc-copy-title {
+    font-size: clamp(24px, 3vw, 34px);
+    font-weight: 400;
+    line-height: 1.25;
+    margin-bottom: 28px;
+}
+
+body.OfflineCash .oc-copy-text {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #2b2b2b;
+    margin-bottom: 20px;
+}
+
+/* Two-up images */
+body.OfflineCash .oc-rounded-img {
+    width: 100%;
+    height: auto;
+    border-radius: 30px;
+    display: block;
+}
+
+/* Feature grid over grey band */
+body.OfflineCash .oc-features {
+    background: #8e8e8e;
+    color: #ffffff;
+}
+
+body.OfflineCash .oc-features h4,
+body.OfflineCash .oc-features p {
+    color: #ffffff;
+}
+
+body.OfflineCash .oc-phone {
+    max-width: 320px;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+body.OfflineCash .oc-feature {
+    padding: 18px 20px;
+}
+
+body.OfflineCash .oc-feature h4 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+body.OfflineCash .oc-feature p {
+    font-size: 15px;
+    line-height: 1.55;
+    opacity: 0.95;
+}
+
+/* Full-width image band */
+body.OfflineCash .oc-band-img {
+    min-height: 50vh;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+/* Contact / feedback */
+body.OfflineCash .oc-contact {
+    background: #f7f7f7;
+    padding-top: 110px;
+    padding-bottom: 90px;
+}
+
+body.OfflineCash .oc-contact-card {
+    background: #ffffff;
+    border-radius: 30px;
+    padding: 48px 40px;
+    max-width: 860px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0 7px 29px 0;
+    margin-top: -220px;
+}
+
+body.OfflineCash .oc-contact-title {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+body.OfflineCash .oc-contact-card .mw-social-links,
+body.OfflineCash .oc-contact-card .module-social-links {
+    margin-top: 18px;
+}
+
+/* ---------- Footer ---------- */
+body.OfflineCash .oc-footer {
+    background: #ffffff;
+    border-top: 1px solid #ececec;
+    padding: 46px 0 30px;
+    text-align: center;
+}
+
+body.OfflineCash .oc-footer-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+body.OfflineCash .oc-footer-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 22px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+body.OfflineCash .oc-footer-nav a {
+    color: #919191;
+    font-size: 15px;
+}
+
+body.OfflineCash .oc-copy {
+    margin: 22px 0 0;
+    color: #919191;
+    font-size: 14px;
+}
+
+/* ---------- Back to top ---------- */
+body.OfflineCash #to-top {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 40;
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 991px) {
+    body.OfflineCash .oc-contact-card {
+        margin-top: -140px;
+    }
+}
+
+@media (max-width: 767px) {
+    body.OfflineCash .oc-header .oc-wrap {
+        flex-wrap: wrap;
+        min-height: 0;
+        padding-top: 14px;
+        padding-bottom: 14px;
+        gap: 12px;
+    }
+
+    body.OfflineCash .oc-nav {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    body.OfflineCash .oc-section {
+        padding: 48px 0;
+    }
+
+    body.OfflineCash .oc-contact-card {
+        margin-top: -90px;
+        padding: 32px 22px;
+    }
+}
