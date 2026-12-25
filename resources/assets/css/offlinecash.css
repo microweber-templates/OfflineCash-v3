@@ -57,7 +57,7 @@ body.OfflineCash .oc-brand {
     font-weight: 700;
     font-size: 22px;
     letter-spacing: 0.5px;
-    color: #000000;
+    color: #f4a261;
     white-space: nowrap;
 }
 
@@ -98,8 +98,8 @@ body.OfflineCash .oc-btn {
     font-size: 18px;
     font-weight: 500;
     line-height: 1;
-    border: 2px solid #000000;
-    background: #000000;
+    border: 2px solid #f4a261;
+    background: #f4a261;
     color: #ffffff;
     transition: all 0.2s ease;
     cursor: pointer;
@@ -115,12 +115,12 @@ body.OfflineCash .oc-btn:hover {
 body.OfflineCash .btn-outline,
 body.OfflineCash .oc-btn-outline {
     background: transparent;
-    color: #000000;
+    color: #f4a261;
 }
 
 body.OfflineCash .btn-outline:hover,
 body.OfflineCash .oc-btn-outline:hover {
-    background: #000000;
+    background: #f4a261;
     color: #ffffff;
 }
 
