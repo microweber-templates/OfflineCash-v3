@@ -13,7 +13,7 @@ description: Home
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>OFFLINE CA$H</title>
+    {!! meta_tags_head() !!}
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Actor&display=swap">
@@ -29,7 +29,7 @@ description: Home
         <div class="oc-wrap">
             <a class="oc-brand" href="{{ site_url() }}">OFFLINE CA$H</a>
             <nav class="oc-nav" aria-label="Primary">
-                <module type="menu" name="OfflineCash Header Menu" template="bootstrap" id="header-menu"/>
+                <module type="menu" name="OfflineCash Header Menu" template="navbar" id="header-menu"/>
             </nav>
             <div class="oc-header-cta">
                 <module type="btn" id="header-reserve-btn" button_text="Reserve now" button_style="btn-primary"/>
@@ -186,7 +186,7 @@ description: Home
         <div class="oc-wrap oc-footer-inner">
             <a class="oc-brand oc-footer-brand" href="{{ site_url() }}">OFFLINE CA$H</a>
             <nav class="oc-footer-nav" aria-label="Footer">
-                <module type="menu" name="OfflineCash Footer Menu" template="bootstrap" id="footer-menu"/>
+                <module type="menu" name="OfflineCash Footer Menu" template="simple" id="footer-menu"/>
             </nav>
             <div class="edit oc-footer-social" rel="global" field="footer_social">
                 <module type="social_links" template="skin-5" id="footer-social-links"/>
